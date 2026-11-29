@@ -1,26 +1,14 @@
 class Solution {
     public int minimumTotal(List<List<Integer>> triangle) {
-        Deque<Integer> dq = new LinkedList<>();
-        dq.addLast(triangle.get(0).get(0));
-        int i = 1;
-        while(i < triangle.size()){
-            int j = 0;
-            int size = dq.size();
-            while(size-- > 0){
-                int n = dq.removeFirst();
-                if( j != 0){
-                    dq.add(Math.min(n + triangle.get(i).get(j),dq.removeLast()));
-                }
-                else dq.addLast(n + triangle.get(i).get(j));
-                j++;
-                dq.addLast(n + triangle.get(i).get(j));
+        int n = triangle.size();
+
+        for(int i = n-2; i >= 0; i--){
+            for(int j = 0; j < i+1; j++){
+                int m = triangle.get(i).get(j) + Math.min(triangle.get(i+1).get(j),triangle.get(i+1).get(j+1));
+                triangle.get(i).set(j,m);
             }
-            i++;
         }
-        int min = Integer.MAX_VALUE;
-        while(!dq.isEmpty()){
-            min = Math.min(min,dq.removeFirst());
-        }
-        return min;
+
+        return triangle.get(0).get(0);
     }
 }
