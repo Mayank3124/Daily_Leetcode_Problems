@@ -9,6 +9,7 @@
 | [0016-3sum-closest](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0018-4sum) |
 | [0036-valid-sudoku](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0040-combination-sum-ii) |
 | [0045-jump-game-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0045-jump-game-ii) |
@@ -132,6 +133,7 @@
 | [0013-roman-to-integer](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0133-clone-graph) |
@@ -365,6 +367,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0059-spiral-matrix-ii) |
@@ -769,6 +772,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0046-permutations) |
@@ -854,4 +858,12 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0852-peak-index-in-a-mountain-array) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
