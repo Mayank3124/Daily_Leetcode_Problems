@@ -2,10 +2,13 @@ class Solution {
     List<List<String>> ans = new ArrayList<>();
     List<String> list =  new ArrayList<>();
     char[] ch ;
-    public boolean check(String s){
-
-        for(int i = 0; i < s.length()/2; i++){
-            if(s.charAt(i) != s.charAt(s.length()-1-i)) return false;
+    public boolean check(StringBuilder s){
+        int l = 0;
+        int r = s.length() - 1;
+        while(l < r){
+            if(s.charAt(l) != s.charAt(r)) return false;
+            l++;
+            r--;
         }
         return true;
     }
@@ -15,12 +18,12 @@ class Solution {
             return ;
         }
 
-        String s = "";
+        StringBuilder s = new StringBuilder();
 
         for(int i = idx; i < ch.length; i++){
-            s = s + ch[i];
+            s.append(ch[i]);
             if(check(s)){
-                list.add(s);
+                list.add(s.toString());
                 back(i+1);
                 list.remove(list.size()-1);
             }
