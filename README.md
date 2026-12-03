@@ -181,6 +181,7 @@
 | [0058-length-of-last-word](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0071-simplify-path) |
+| [0131-palindrome-partitioning](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0131-palindrome-partitioning) |
 | [0171-excel-sheet-column-number](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0242-valid-anagram) |
@@ -528,6 +529,7 @@
 | [0119-pascals-triangle-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0300-longest-increasing-subsequence) |
@@ -782,6 +784,7 @@
 | [0077-combinations](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0077-combinations) |
 | [0090-subsets-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0113-path-sum-ii) |
+| [0131-palindrome-partitioning](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0257-binary-tree-paths) |
 | [0784-letter-case-permutation](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0784-letter-case-permutation) |
