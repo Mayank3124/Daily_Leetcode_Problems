@@ -1,22 +1,19 @@
 class Solution {
-    StringBuilder str = new StringBuilder();
-    public void helper( int idx){
-        if(idx < 0) idx = 0;
-        for(int i = idx; i < str.length() - 1; i++){
-            int diff = (str.charAt(i) - str.charAt(i+1))%24;
+    
+    public String resultingString(String s) {
+        StringBuilder str = new StringBuilder(s);
+        int idx = 0;
+        while(idx < str.length()-1){
+            int diff = (str.charAt(idx) - str.charAt(idx+1))%24;
             if(diff == -1 || diff == 1) {
-                str.deleteCharAt(i);
-                str.deleteCharAt(i);
-                helper(i-1);
-                break;
+                str.deleteCharAt(idx);
+                str.deleteCharAt(idx);
+                if(idx > 0) idx--;
+            }else {
+                idx++;
             }
 
         }
-        
-    }
-    public String resultingString(String s) {
-        str.append(s);
-        helper(0);
         return str.toString();
         
     }
