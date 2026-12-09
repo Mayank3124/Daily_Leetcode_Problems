@@ -60,6 +60,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0494-target-sum](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0506-relative-ranks) |
@@ -541,6 +542,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0494-target-sum](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/2328-number-of-increasing-paths-in-a-grid) |
@@ -797,6 +799,7 @@
 | [0131-palindrome-partitioning](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0494-target-sum) |
 | [0784-letter-case-permutation](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0784-letter-case-permutation) |
 | [0797-all-paths-from-source-to-target](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -861,6 +864,7 @@
 | ------- |
 | [0279-perfect-squares](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -884,4 +888,8 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0037-sudoku-solver) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
