@@ -1,4 +1,5 @@
 class Solution {
+    int[][] dirs = {{0,1},{1,0},{0,-1},{-1,0}};
     boolean[][] check ;
     public boolean back(int idx, int m, int n, char[][] board, String word){
         int i = board.length;
@@ -9,7 +10,6 @@ class Solution {
 
         check[m][n] = true;
 
-        int[][] dirs = {{0,1},{1,0},{0,-1},{-1,0}};
 
         for(int[] dir : dirs){
             int newM = m + dir[0];
