@@ -7,13 +7,10 @@ class Solution {
 
         for(int[] operat : operations){
             map.put(operat[1],map.get(operat[0]));
-            map.remove(operat[0]);
+            nums[map.get(operat[1])] = operat[1];
         }
 
         
-        for(int key : map.keySet()){
-            nums[map.get(key)] = key;
-        }
 
         return nums;
 
