@@ -1,21 +1,23 @@
 class Solution {
     public int[] arrayChange(int[] nums, int[][] operations) {
-        HashMap<Integer,Integer> map = new HashMap<>();
+        Integer[] count = new Integer[1000001];
+
         for(int i = 0; i < nums.length; i++){
-            map.put(nums[i],i);
+            count[nums[i]] = i;
         }
 
-        for(int[] operat : operations){
-            map.put(operat[1],map.get(operat[0]));
-            map.remove(operat[0]);
+        for(int[] op : operations){
+            count[op[1]] = count[op[0]];
+            count[op[0]] = null;
         }
 
-        int[] ans = new int[nums.length];
-        for(int key : map.keySet()){
-            ans[map.get(key)] = key;
+        for(int i = 0; i < 1000001; i++){
+            if(count[i] != null){
+                nums[count[i]] = i;
+            }
         }
 
-        return ans;
+        return nums;
 
     }
 }
