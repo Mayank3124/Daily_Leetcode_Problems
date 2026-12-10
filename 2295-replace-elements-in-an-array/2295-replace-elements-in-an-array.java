@@ -10,12 +10,12 @@ class Solution {
             map.remove(operat[0]);
         }
 
-        int[] ans = new int[nums.length];
+        
         for(int key : map.keySet()){
-            ans[map.get(key)] = key;
+            nums[map.get(key)] = key;
         }
 
-        return ans;
+        return nums;
 
     }
 }
