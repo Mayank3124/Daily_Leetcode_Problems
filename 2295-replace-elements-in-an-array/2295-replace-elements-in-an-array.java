@@ -6,8 +6,9 @@ class Solution {
         }
 
         for(int[] operat : operations){
-            map.put(operat[1],map.get(operat[0]));
-            nums[map.get(operat[1])] = operat[1];
+            int i = map.get(operat[0]);
+            map.put(operat[1],i);
+            nums[i] = operat[1];
         }
 
         
