@@ -22,6 +22,7 @@ class Solution {
         return false;
     }
     public boolean exist(char[][] board, String word) {
+        if(word.length() > board.length * board[0].length) return false;
         check = new boolean[board.length][board[0].length];
 
         for(int i = 0; i < board.length; i++){
