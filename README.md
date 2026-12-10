@@ -26,6 +26,7 @@
 | [0064-minimum-path-sum](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0090-subsets-ii) |
 | [0119-pascals-triangle-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0119-pascals-triangle-ii) |
@@ -186,6 +187,7 @@
 | [0058-length-of-last-word](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0071-simplify-path) |
+| [0079-word-search](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0131-palindrome-partitioning) |
 | [0171-excel-sheet-column-number](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0205-isomorphic-strings) |
@@ -385,6 +387,7 @@
 | [0063-unique-paths-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0240-search-a-2d-matrix-ii) |
@@ -750,6 +753,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0101-symmetric-tree) |
@@ -797,6 +801,7 @@
 | [0051-n-queens](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0077-combinations) |
+| [0079-word-search](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/Mayank3124/Daily_Leetcode_Problems/tree/master/0131-palindrome-partitioning) |
